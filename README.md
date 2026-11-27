@@ -27,7 +27,11 @@
 
 ## 快速安装
 
-1. 克隆或下载本仓库到本地。
+1. 克隆或下载本仓库到本地：
+   ```bash
+   git clone https://github.com/Crait7/Antigravity-chat-exporter.git
+   cd Antigravity-chat-exporter
+   ```
 2. 在仓库根目录执行一键安装脚本：
    ```bash
    node scripts/install.mjs --install

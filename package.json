@@ -2,6 +2,18 @@
   "name": "antigravity-chat-exporter",
   "version": "0.1.0",
   "description": "Google Antigravity auxiliary pane plugin to copy or export conversation turns as Markdown, Retina PNG image cards, or vector PDF files.",
+  "author": {
+    "name": "Crait7",
+    "url": "https://github.com/Crait7"
+  },
+  "homepage": "https://github.com/Crait7/Antigravity-chat-exporter#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Crait7/Antigravity-chat-exporter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Crait7/Antigravity-chat-exporter/issues"
+  },
   "license": "MIT",
   "private": false,
   "engines": {
