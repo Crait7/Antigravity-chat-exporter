@@ -71,28 +71,6 @@ antigravity-chat-exporter/
 
 ---
 
-## 本地测试与手动推送到 GitHub
-
-运行自动化测试（包含解析、Markdown 安全渲染、HTTP 鉴权与真实 PNG/PDF 渲染验收）：
-```bash
-npm test
-```
-
-如果你准备将本地仓库手动推送到自己的 GitHub 仓库（假设已安装 Git）：
-```bash
-git init
-git add .
-git commit -m "feat: initial release v0.1.0 of Antigravity Chat Exporter"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/antigravity-chat-exporter.git
-git push -u origin main
-git tag v0.1.0
-git push origin v0.1.0
-```
-*(推送后可按需在 `plugin.json` 中补充 `"repository"` 与 `"homepage"` 指向你的仓库链接。)*
-
----
-
 ## 许可证
 
 基于 [MIT License](./LICENSE) 开源。
