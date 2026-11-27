@@ -22,7 +22,3 @@
    node scripts/install.mjs --install
    node scripts/install.mjs --check
    ```
-
-## 提交规范
-- 建议使用 Conventional Commits（如 `feat:`、`fix:`、`docs:`、`test:`、`refactor:`）。
-- 提交 PR 前请确保 `npm test` 与 `.github/workflows/ci.yml` 中的清单校验全部通过。
