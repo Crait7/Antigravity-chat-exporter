@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "server.cjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "对话三合一导出",
+  "description": "离线只读当前 Antigravity 会话日志，支持每段回复与多轮合并一键复制为 Markdown、高清图片 PNG（支持自动分页）或矢量 PDF 文件。",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "对话三合一导出",
+    "views": [
+      {
+        "title": "对话导出 (MD/图/PDF)",
+        "path": "/ui.html",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-chat-exporter",
+  "version": "0.1.0",
+  "description": "Google Antigravity auxiliary pane plugin to copy or export conversation turns as Markdown, Retina PNG image cards, or vector PDF files.",
+  "license": "MIT",
+  "private": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/exporter.test.mjs",
+    "install:plugin": "node scripts/install.mjs --install",
+    "check:plugin": "node scripts/install.mjs --check",
+    "uninstall:plugin": "node scripts/install.mjs --uninstall",
+    "dev": "node sidecars/exporter-pane/server.cjs"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "sidecar",
+    "markdown",
+    "pdf",
+    "png",
+    "export"
+  ]
+}
